@@ -1,0 +1,51 @@
+const theme = require("../theme");
+
+// Chat, Inline Chat & Agents Colors (VS Code Modern / 2026)
+// https://code.visualstudio.com/api/references/theme-color
+
+module.exports = {
+  "chat.requestBorder": theme.backgroundLight,
+  "chat.requestBubbleBackground": theme.backgroundDark,
+  "chat.requestBubbleHoverBackground": theme.primary + "1F",
+  "chat.requestCodeBorder": theme.backgroundLight,
+  "chat.slashCommandBackground": theme.primary + "26",
+  "chat.slashCommandForeground": theme.primary,
+  "chat.editedFileForeground": theme.orange,
+  "chat.avatarBackground": theme.primary,
+  "chat.avatarForeground": theme.white,
+  "chat.linesAddedForeground": theme.green,
+  "chat.linesRemovedForeground": theme.red,
+  "chat.checkpointSeparator": theme.backgroundLight,
+  "chat.inputWorkingBorderColor1": theme.primary,
+
+  "inlineChat.background": theme.backgroundDark,
+  "inlineChat.foreground": theme.foreground,
+  "inlineChat.border": theme.backgroundLight,
+  "inlineChat.shadow": theme.transparent,
+  "inlineChatInput.background": theme.background,
+  "inlineChatInput.border": theme.backgroundLight,
+  "inlineChatInput.focusBorder": theme.primary,
+  "inlineChatInput.placeholderForeground": theme.foregroundDark,
+
+  "agents.background": theme.background,
+  "agentsPanel.background": theme.backgroundDark,
+  "agentsPanel.foreground": theme.foreground,
+  "agentsPanel.border": theme.backgroundLight,
+  "surface.background": theme.backgroundDark,
+  "surface.foreground": theme.foreground,
+  "surface.border": theme.backgroundLight,
+  "agentsGradient.tintColor": theme.primary,
+  "agentsChatInput.background": theme.background,
+  "agentsChatInput.foreground": theme.foreground,
+  "agentsChatInput.border": theme.backgroundLight,
+  "agentsChatInput.focusBorder": theme.primary,
+  "agentsChatInput.placeholderForeground": theme.foregroundDark,
+  "agentsNewSessionButton.background": theme.transparent,
+  "agentsNewSessionButton.foreground": theme.foreground,
+  "agentsNewSessionButton.border": theme.backgroundLight,
+  "agentsNewSessionButton.hoverBackground": theme.primary + "1F",
+  "agentsBadge.background": theme.primary,
+  "agentsBadge.foreground": theme.white,
+  "agentsUnreadBadge.background": theme.primary,
+  "agentsUnreadBadge.foreground": theme.white,
+};

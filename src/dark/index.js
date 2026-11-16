@@ -36,6 +36,8 @@ const theme = {
     ...colors.settingsEditor,
     ...colors.breadcrumbs,
     ...colors.snippets,
+    ...colors.chatAndAgents,
+    ...colors.actionAndCharts,
   },
   tokenColors,
   semanticTokenColors,

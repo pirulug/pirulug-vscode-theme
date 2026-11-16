@@ -6,5 +6,12 @@ const theme = require("../theme");
 module.exports = {
   "button.background": theme.primary,
   "button.foreground": theme.background,
-  "button.hoverBackground": theme.primaryAlt,
+  "button.hoverBackground": theme.primary + "D9",
+  "button.border": theme.transparent,
+  "button.secondaryBackground": theme.backgroundLight,
+  "button.secondaryForeground": theme.foreground,
+  "button.secondaryHoverBackground": theme.primary + "26",
+  "checkbox.background": theme.backgroundDark,
+  "checkbox.border": theme.backgroundLight,
+  "checkbox.foreground": theme.foreground,
 };

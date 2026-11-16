@@ -5,6 +5,6 @@ const theme = require("../theme");
 
 module.exports = {
   "welcomePage.buttonBackground": theme.backgroundDark,
-  "welcomePage.buttonHoverBackground": "#30373A",
+  "welcomePage.buttonHoverBackground": theme.primary + "26",
   "walkThrough.embeddedEditorBackground": theme.backgroundDark
 };

@@ -4,10 +4,14 @@ const theme = require("../theme");
 // https://code.visualstudio.com/docs/getstarted/theme-color-reference#_base-colors
 
 module.exports = {
-  focusBorder: theme.backgroundLight,
+  focusBorder: theme.primary + "99",
   foreground: theme.foreground,
+  disabledForeground: theme.foregroundDark + "99",
+  "icon.foreground": theme.foregroundDark,
   "widget.shadow": theme.transparent,
+  "widget.border": theme.backgroundLight,
   "selection.background": theme.primary,
+  "sash.hoverBorder": theme.primary,
   descriptionForeground: theme.foregroundDark,
   errorForeground: theme.red,
 };

@@ -20,5 +20,13 @@ module.exports = {
   "terminal.ansiBrightCyan": theme.cyan,
   "terminal.ansiWhite": theme.foreground,
   "terminal.ansiBrightWhite": theme.foreground,
-  "terminal.border": "#30373A"
+  "terminal.border": theme.backgroundLight,
+  "terminal.background": theme.background,
+  "terminal.foreground": theme.foreground,
+  "terminal.selectionBackground": theme.selectionBackground,
+  "terminal.tab.activeBorder": theme.primary,
+  "terminalCursor.foreground": theme.primary,
+  "terminalCursor.background": theme.background,
+  "terminalStickyScroll.background": theme.background,
+  "terminalStickyScrollHover.background": theme.primary + "14",
 };

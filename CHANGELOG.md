@@ -1,5 +1,27 @@
 # Change Log
 
+## v0.2.0
+
+- **Updated for modern VS Code (1.100+ / 2026 UI)**:
+  - Updated `engines.vscode` to `^1.100.0`.
+  - Added **Chat, Inline Chat & Agents** color tokens (`chat.*`, `inlineChat.*`, `inlineChatInput.*`, `agents.*`, `agentsPanel.*`, `agentsChatInput.*`, `agentsNewSessionButton.*`, `agentsBadge.*`, `surface.*`).
+  - Added **Command Center, Menu & Menubar** colors (`commandCenter.*`, `menu.*`, `menubar.*`).
+  - Added **Sticky Scroll** (`editorStickyScroll.*`, `terminalStickyScroll.*`), **Multi-Diff Editor** (`multiDiffEditor.*`), **Minimap Slider**, and **Editor Comments** colors.
+  - Added **Modern Activity Bar & Top Activity Bar** tokens (`modernActivityBar.*`, `modernActivityBarItem.*`, `activityBarTop.*`, `activityWarningBadge.*`, `activityErrorBadge.*`).
+  - Added **Charts, Toolbar & Action Bar** tokens (`charts.*`, `toolbar.*`, `actionBar.*`).
+  - Added **Quick Input, Secondary Buttons, Checkboxes & Status Bar** state tokens (`quickInput.*`, `quickInputList.*`, `button.secondary*`, `checkbox.*`, `statusBarItem.*`).
+- **Primary Accent (`#ff0055`) in Hovers, Selections & Focus**:
+  - Integrated `theme.primary` across hover states (`list.hoverBackground`, `tab.hoverBackground`, `editor.hoverHighlightBackground`, `editorHoverWidget.border`, `statusBarItem.hoverBackground`, `scrollbarSlider.hoverBackground`, `toolbar.hoverBackground`, `chat.requestBubbleHoverBackground`, etc.).
+  - Integrated `theme.primary` across selections and focus (`focusBorder`, `list.activeSelectionBackground`, `list.focusBackground`, `list.focusOutline`, `editorSuggestWidget.selectedBackground`, `peekViewResult.selectionBackground`, `menu.selectionBackground`, `menubar.selectionBackground`, `quickInputList.focusBackground`, `editor.selectionHighlightBackground`, `editor.wordHighlightBackground`).
+- **Complete Git, Diff & Merge Integration**:
+  - Added full `gitDecoration.*` tokens, `git.blame.editorDecorationForeground`, and Source Control Graph (`scmGraph.*`) colors.
+  - Refined `diffEditor.*` and `merge.*` / `mergeEditor.*` colors for clear distinction in both Dark and Light themes.
+- **Fixes & Cleanup**:
+  - Replaced deprecated `editorIndentGuide.background` / `editorIndentGuide.activeBackground` with `editorIndentGuide.background1` / `editorIndentGuide.activeBackground1`.
+  - Fixed `button.hoverBackground` (previously referencing undefined `theme.primaryAlt`).
+  - Fixed hardcoded dark borders (`#30373A`) in Light theme (`titleBar.border`, `statusBar.border`, `pickerGroup.border`, `terminal.border`) to use `theme.backgroundLight`.
+  - Updated `README.md` with new features and development watch scripts.
+
 ## v0.1.1
 
 - **Harmonized source logic** between Dark and Light themes for better consistency.

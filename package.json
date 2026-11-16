@@ -2,7 +2,7 @@
   "name": "pirulug-theme",
   "displayName": "Pirulug Theme",
   "description": "A clean, minimal and well-balanced VS Code theme with Dark and Light variants, focused on readability and productivity.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "publisher": "Pirulug",
   "author": {
     "name": "Pirulug",
@@ -18,7 +18,7 @@
     "url": "https://github.com/pirulug/pirulug-vscode-theme/issues"
   },
   "engines": {
-    "vscode": "^1.80.0"
+    "vscode": "^1.100.0"
   },
   "categories": [
     "Themes"

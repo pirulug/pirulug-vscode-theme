@@ -20,9 +20,12 @@ A clean, minimal, and premium VS Code theme that comes in Dark and Light variant
 
 ## Features
 
-- **Harmonized Colors**: Perfectly balanced palettes for both variants, sharing the same "Pirulug" brand identity.
-- **Premium Syntax Highlighting**: Semantic-aware highlighting with italics and bold weights for a professional look.
-- **Optimized for Web Development**: Enhanced support for **PHP, SCSS, HTML, CSS, JS, and Pug**.
+- **Modern VS Code UI (1.100+ / 2026)**: Full support for **Chat, Inline Chat, Agents Panel, Command Center, Sticky Scroll, Multi-Diff Editor, Modern Activity Bar, and Charts**.
+- **Signature `#ff0055` Accent**: Cohesive primary color integration across **hovers, selections, focus rings, tabs, and active indicators** in both Dark and Light variants.
+- **Complete Git & Merge Integration**: Rich styling for **Git file decorations, Source Control Graph (`scmGraph`), Diff Editor, and 3-way Merge Editor**.
+- **Harmonized Colors**: Balanced Dark and Light palettes sharing the same "Pirulug" brand identity.
+- **Premium Syntax Highlighting**: Semantic-aware highlighting with italics and bold weights for a clean, readable look.
+- **Optimized for Web Development**: Enhanced support for **PHP, SCSS, HTML, CSS, JS/TS, JSON, and Pug**.
 - **Minimalist Interface**: Reduced UI noise to keep you focused on your code.
 
 ## Installation
@@ -43,6 +46,11 @@ If you want to contribute or build the theme from source:
 3. Generate the theme JSON files from the source files in `src/`:
    ```bash
    npm run build
+   ```
+   Or watch for changes while developing:
+   ```bash
+   npm run watch:dark
+   npm run watch:light
    ```
 4. Package the extension into a `.vsix` file:
    ```bash

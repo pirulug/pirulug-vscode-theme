@@ -5,7 +5,7 @@ const theme = require("../theme");
 
 module.exports = {
   "scrollbar.shadow": theme.transparent,
-  "scrollbarSlider.activeBackground": theme.backgroundLight,
+  "scrollbarSlider.activeBackground": theme.primary + "80",
   "scrollbarSlider.background": "#FFFFFF0F",
-  "scrollbarSlider.hoverBackground": "#FFFFFF1F"
+  "scrollbarSlider.hoverBackground": theme.primary + "4D",
 };
