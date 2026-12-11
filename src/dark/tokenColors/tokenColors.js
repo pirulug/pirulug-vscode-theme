@@ -1,4 +1,7 @@
 const theme = require("../theme");
+const php = require("./leng/php");
+const rust = require("./leng/rust");
+const javascript = require("./leng/javascript");
 
 module.exports = [
   {
@@ -318,75 +321,9 @@ module.exports = [
     },
   },
   // php
-  {
-    scope: [
-      "entity.name.type.class.php",
-      "entity.other.inherited-class.php"
-    ],
-    settings: {
-      fontStyle: "italic bold",
-      foreground: theme.purple
-    },
-  },
-  {
-    scope: [
-      "entity.name.function.php",
-      "support.function.construct.php",
-      "support.function.magic.php"
-    ],
-    settings: {
-      fontStyle: "italic bold",
-      foreground: theme.blue
-    },
-  },
-  {
-    scope: [
-      "storage.modifier.extends.php",
-      "storage.modifier.php"
-    ],
-    settings: {
-      fontStyle: "italic bold",
-      foreground: theme.magenta
-    },
-  },
-  {
-    scope: [
-      "support.function.php",
-      "support.function.string.php",
-      "support.function.array.php"
-    ],
-    settings: {
-      fontStyle: "italic bold",
-      foreground: theme.green
-    },
-  },
-  {
-    scope: [
-      "punctuation.section.embedded.begin.php",
-      "punctuation.section.embedded.end.php"
-    ],
-    settings: {
-      fontStyle: "bold",
-      foreground: theme.purple
-    },
-  },
-  {
-    scope: [
-      "variable.other.php",
-      "variable.other.property.php",
-      "variable.other.readwrite.php"
-    ],
-    settings: {
-      foreground: theme.cyan
-    },
-  },
-  {
-    scope: "keyword.control.php",
-    settings: {
-      fontStyle: "italic",
-      foreground: theme.magenta
-    }
-  },
+  ...php,
+  // rust
+  ...rust,
   // html
   {
     scope: [
@@ -480,38 +417,7 @@ module.exports = [
     }
   },
   // JS / TS
-  {
-    scope: [
-      "storage.type.js",
-      "storage.type.ts",
-      "keyword.control.js",
-      "keyword.control.ts",
-      "keyword.operator.new.js",
-      "keyword.operator.new.ts"
-    ],
-    settings: {
-      fontStyle: "italic",
-      foreground: theme.magenta
-    }
-  },
-  {
-    scope: [
-      "entity.name.function.js",
-      "entity.name.function.ts",
-      "support.function.dom.js",
-      "support.function.dom.ts"
-    ],
-    settings: {
-      foreground: theme.blue
-    }
-  },
-  {
-    scope: "variable.language.this",
-    settings: {
-      fontStyle: "bold",
-      foreground: theme.orange
-    }
-  },
+  ...javascript,
   // pug
   {
     scope: [

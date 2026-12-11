@@ -6,6 +6,7 @@ const semanticTokenColors = require("./tokenColors/semanticTokenColors");
 const theme = {
   name: "Pirulug Light",
   type: "light",
+  semanticHighlighting: true,
   colors: {
     ...colors.baseColors,
     ...colors.textColors,

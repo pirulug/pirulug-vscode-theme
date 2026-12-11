@@ -1,5 +1,15 @@
 # Change Log
 
+## v0.3.0
+
+- **Enhanced Syntax Highlighting (Dark & Light Themes)**:
+  - **PHP**: Modularized into dedicated language token rules (`leng/php.js`) with distinct bold/italic styling for tags (`<?php`, `?>`), control keywords, language constructs (`echo`, `isset`, `new`), classes/namespaces, function declarations vs. calls, `$` sigils, properties, parameters, `$this`, superglobals (`$_SERVER`), operators, constants, and attributes/PHPDoc.
+  - **Rust**: Added full language-specific token rules (`leng/rust.js`) covering attributes (`#[derive(...)]`), control keywords, storage types, modifiers (`pub`, `mut`, `unsafe`), lifetimes (`'a`, `'static`), structs/enums/traits, primitive types, function declarations vs. calls, macros (`println!`), `self`/`Self`, parameters, struct fields, modules, operators, and format placeholders (`{}`, `{:?}`).
+  - **JavaScript / TypeScript / JSX**: Modularized into dedicated token rules (`leng/javascript.js`) with rich colors and bold/italic emphasis for control keywords, storage types, modifiers (`async`, `static`, `extends`), arrow functions (`=>`), special operators, function declarations vs. calls, classes/types, global/DOM objects (`window`, `document`, `console`), `this`/`super`, parameters, object properties, template interpolation (`${...}`), JSX/TSX components/tags/props, and JSDoc.
+- **Semantic Highlighting Support**:
+  - Enabled `semanticHighlighting: true` in both **Pirulug Dark** and **Pirulug Light**.
+  - Expanded `semanticTokenColors.js` with full rules for namespaces, classes, structs, enums, interfaces, functions/methods (declarations vs. calls), macros, mutable variables, lifetimes, `self`, parameters, properties, modifiers, decorators, and operators.
+
 ## v0.2.0
 
 - **Updated for modern VS Code (1.100+ / 2026 UI)**:
