@@ -29,7 +29,7 @@ module.exports = [
     name: "String",
     scope: "string",
     settings: {
-      foreground: theme.yellow,
+      foreground: theme.string,
     },
   },
   {
@@ -354,7 +354,7 @@ module.exports = [
   {
     scope: "string.quoted.double.html",
     settings: {
-      foreground: theme.yellow
+      foreground: theme.string
     }
   },
   {

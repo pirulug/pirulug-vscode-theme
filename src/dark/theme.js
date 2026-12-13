@@ -25,6 +25,7 @@ module.exports = {
   // Syntax colors
   comment: "#7c7c7c",
   punctuation: "#ffffff",
+  string: "#f2d675",
 
   // Brand
   primary: "#ff0055",

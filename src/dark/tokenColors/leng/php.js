@@ -135,14 +135,6 @@ module.exports = [
       foreground: theme.blue,
     },
   },
-  // PHP Variable Sigil ($)
-  {
-    name: "PHP Variable Sigil",
-    scope: ["punctuation.definition.variable.php"],
-    settings: {
-      foreground: theme.primary,
-    },
-  },
   // PHP Variables
   {
     name: "PHP Variables",

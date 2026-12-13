@@ -1,5 +1,10 @@
 # Change Log
 
+## v0.3.1
+
+- **PHP Variable Sigil (`$`)**: Removed the separate `punctuation.definition.variable.php` override in both Dark and Light themes so the `$` prefix inherits the exact color and style of its variable (`$this`, parameters, regular variables, and superglobals).
+- **Softer String Color (Dark Theme)**: Added a dedicated `theme.string` color (`#f2d675`) in Pirulug Dark for strings and HTML double-quoted strings, reducing visual harshness while preserving contrast.
+
 ## v0.3.0
 
 - **Enhanced Syntax Highlighting (Dark & Light Themes)**:
